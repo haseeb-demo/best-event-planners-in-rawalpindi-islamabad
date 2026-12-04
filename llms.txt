@@ -1,0 +1,9 @@
+# /Best Event Planners in Rawalpindi Islamabad/
+
+Canonical Origin: https://haseeb-demo.github.io/best-event-planners-in-rawalpindi-islamabad
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/best-event-planners-in-rawalpindi-islamabad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/best-event-planners-in-rawalpindi-islamabad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/best-event-planners-in-rawalpindi-islamabad/robots.txt): Crawler rules and permissions.
